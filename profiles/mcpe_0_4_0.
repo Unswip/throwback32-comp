@@ -1,0 +1,8 @@
+{
+  "package": "com.mojang.minecraftpe",
+  "ui": {
+    "legacy_dialog_compat": true,
+    "lock_density_dpi": 240,
+    "external_options_editor": true
+  }
+}
