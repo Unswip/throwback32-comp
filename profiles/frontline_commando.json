@@ -1,0 +1,10 @@
+{
+  "package": "com.glu.modwarsniper",
+  "compat": {
+    "sqlite_internal_storage": true,
+    "jni_null_map_guard": true,
+    "stub_prefixes": ["com.kontagent.", "com.amazon.device.ads."],
+    "input_ring_buffer_lockfree": true,
+    "code_cache_invalidate_throttle_ms": 250
+  }
+}
