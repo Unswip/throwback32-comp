@@ -1,0 +1,9 @@
+{
+  "package": "com.ninjakiwi.sas3",
+  "audio": {
+    "upscale_8bit_to_16bit": true,
+    "mode": "lut_signed_bias",
+    "target_sample_rate": 48000,
+    "channels": 2
+  }
+}
